@@ -50,3 +50,4 @@ git log
 cat distance.py 
 clear
 git status
+nano distance.py
