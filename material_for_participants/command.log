@@ -158,3 +158,4 @@ git commit --amend -m "Increase time"
 git log --oneline
 clear
 nano distance.py 
+git diff
