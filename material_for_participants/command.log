@@ -39,3 +39,4 @@ git commit -m "Add distance.py with variables"
 git status
 git log
 nano distance.py
+python distance.py
