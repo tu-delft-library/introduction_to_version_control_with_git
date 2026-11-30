@@ -221,3 +221,4 @@ git status
 git log --oneline
 git show
 clear
+pwd
