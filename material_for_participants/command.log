@@ -163,3 +163,4 @@ git add distance.py
 git commit --amend --no-edit
 git log --oneline
 git show
+clear
