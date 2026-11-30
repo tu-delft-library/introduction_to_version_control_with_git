@@ -134,3 +134,4 @@ git status
 git log --online
 git log --oneline
 nano distance.py 
+python distance.py 
