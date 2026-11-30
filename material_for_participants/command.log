@@ -49,3 +49,4 @@ git commit -m "Implement free fall formula"
 git log
 cat distance.py 
 clear
+git status
