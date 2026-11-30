@@ -86,3 +86,4 @@ clear
 pwd
 cd ..
 cd free_fall/
+git status
