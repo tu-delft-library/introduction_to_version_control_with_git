@@ -246,3 +246,4 @@ git push origin main
 clear
 nano distance.py
 python distance.py 
+git status
