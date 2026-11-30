@@ -25,3 +25,4 @@ ls -a
 ls .git
 git status
 cd ..
+pwd
