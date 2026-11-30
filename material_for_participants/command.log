@@ -199,3 +199,4 @@ pwd
 git status
 ls
 mkdir plots
+touch earth.png moon.png
