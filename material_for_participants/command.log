@@ -121,3 +121,5 @@ cd ~/Desktop/bio
 nano me.md 
 git add me.md
 nano me.md
+git commit -m "My opinions about the red sauce"
+cat me.md 
