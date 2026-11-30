@@ -62,3 +62,5 @@ git commit -m "Make output human readable"
 git log
 clear
 pwd
+cd ..
+pwd
