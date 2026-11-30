@@ -64,3 +64,4 @@ clear
 pwd
 cd ..
 pwd
+mkdir bio
