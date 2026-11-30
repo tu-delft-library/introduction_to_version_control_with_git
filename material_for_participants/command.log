@@ -170,3 +170,4 @@ pwd
 nano me.md
 cat me.md 
 git add me.md
+git commit -m "My favorite pasta"
