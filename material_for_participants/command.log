@@ -229,3 +229,5 @@ nano .gitignore
 git add .gitignore 
 git commit -m "Ignore all pdfs"
 git status --ignore
+git status --ignored
+git status
