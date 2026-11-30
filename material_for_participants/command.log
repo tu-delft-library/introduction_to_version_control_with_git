@@ -16,3 +16,4 @@ clear
 pwd
 mkdir free_fall
 ls
+cd free_fall
