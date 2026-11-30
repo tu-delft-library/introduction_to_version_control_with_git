@@ -241,3 +241,4 @@ ssh -T git@github.com
 pwd
 cd ../free_fall/
 git remote add origin git@github.com:catactg/free_fall.git
+git remote -v
