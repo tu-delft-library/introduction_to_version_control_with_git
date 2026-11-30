@@ -18,3 +18,4 @@ mkdir free_fall
 ls
 cd free_fall
 pwd
+ls
