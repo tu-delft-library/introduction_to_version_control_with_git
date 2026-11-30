@@ -30,3 +30,4 @@ git status
 cd free_fall
 git status
 nano distance.py
+cat distance.py
