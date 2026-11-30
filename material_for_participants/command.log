@@ -256,3 +256,4 @@ git push origin main
 git pull origin main
 ls -a
 cd ..
+rm -rf free_fall/
