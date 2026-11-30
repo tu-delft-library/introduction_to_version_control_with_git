@@ -120,3 +120,4 @@ pwd
 cd ~/Desktop/bio
 nano me.md 
 git add me.md
+nano me.md
