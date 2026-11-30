@@ -51,3 +51,4 @@ cat distance.py
 clear
 git status
 nano distance.py
+cat distance.py 
