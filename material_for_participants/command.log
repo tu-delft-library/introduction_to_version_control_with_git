@@ -213,3 +213,4 @@ git add earth.png
 git status --ignored
 touch plots/pluto.jpg
 git status
+mkdir more_plots
