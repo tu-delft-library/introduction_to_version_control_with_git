@@ -125,3 +125,4 @@ git commit -m "My opinions about the red sauce"
 cat me.md 
 git diff
 git restore me.md
+cat me.md
