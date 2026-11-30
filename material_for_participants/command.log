@@ -232,3 +232,4 @@ git status --ignore
 git status --ignored
 git status
 nano .gitignore 
+git status
