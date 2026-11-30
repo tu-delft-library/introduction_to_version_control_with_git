@@ -193,3 +193,4 @@ git show --stat
 git show
 clear
 pwd
+cd ..
