@@ -109,3 +109,4 @@ cat distance.py
 python distance.py 
 git log --oneline
 git tag -a formula e16587f
+git log --oneline
