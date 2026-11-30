@@ -98,3 +98,4 @@ git diff HEAD~3
 git log --oneline
 git show HEAD~2
 git diff HEAD~2
+git show HEAD~2
