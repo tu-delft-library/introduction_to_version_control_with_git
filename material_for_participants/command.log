@@ -91,3 +91,4 @@ git log --oneline
 nano distance.py 
 python distance.py 
 git diff
+git diff HEAD distance.py 
