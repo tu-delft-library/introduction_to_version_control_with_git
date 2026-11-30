@@ -141,3 +141,4 @@ git add .
 git commit -m "Increase time"
 git show
 git reset --hard HEAD~1
+git log --oneline
