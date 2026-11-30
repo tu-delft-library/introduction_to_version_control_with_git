@@ -111,3 +111,4 @@ git log --oneline
 git tag -a formula e16587f
 git log --oneline
 git restore -s formula distance.py 
+python distance.py 
