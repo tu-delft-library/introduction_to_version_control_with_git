@@ -42,3 +42,4 @@ nano distance.py
 python distance.py
 cat distance.py 
 git diff
+git commit -m "Implement free fall formula"
