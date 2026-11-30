@@ -258,3 +258,4 @@ ls -a
 cd ..
 rm -rf free_fall/
 ls
+git status
