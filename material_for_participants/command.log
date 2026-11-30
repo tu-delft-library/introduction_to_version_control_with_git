@@ -131,3 +131,5 @@ pwd
 cd ..
 cd free_fall/
 git status
+git log --online
+git log --oneline
