@@ -184,3 +184,4 @@ nano me.md
 git add me.md 
 git commit -m "wip"
 git log --oneline
+git show
