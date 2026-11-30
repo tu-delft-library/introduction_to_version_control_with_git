@@ -6,3 +6,4 @@ pwd
 git version
 git config --global user.name "Catalina Tobon Gomez"
 git config --global user.email "catactg@gmail.com"
+git config --global core.editor "nano -w"
