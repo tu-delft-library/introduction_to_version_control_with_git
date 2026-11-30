@@ -136,3 +136,4 @@ git log --oneline
 nano distance.py 
 python distance.py 
 python distance.py > test.txt
+cat test.txt 
