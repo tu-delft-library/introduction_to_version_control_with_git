@@ -77,3 +77,4 @@ git add me.md
 git diff --staged
 git diffd
 git diff
+git diff --staged
