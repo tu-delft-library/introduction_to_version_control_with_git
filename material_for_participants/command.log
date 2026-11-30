@@ -164,3 +164,4 @@ git commit --amend --no-edit
 git log --oneline
 git show
 clear
+pwd
