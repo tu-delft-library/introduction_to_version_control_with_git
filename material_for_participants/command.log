@@ -4,3 +4,4 @@ pwd
 cd Desktop/
 pwd
 git version
+git config --global user.name "Catalina Tobon Gomez"
