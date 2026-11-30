@@ -85,3 +85,4 @@ git diff --staged
 clear
 pwd
 cd ..
+cd free_fall/
