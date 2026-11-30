@@ -74,3 +74,4 @@ nano me.md
 git diff
 git diff me.md
 git add me.md
+git diff --staged
