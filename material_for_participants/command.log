@@ -151,3 +151,4 @@ git reset --hard HEAD~1
 git log --oneline
 clear
 nano distance.py 
+git add distance.py 
