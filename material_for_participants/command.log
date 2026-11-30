@@ -192,3 +192,4 @@ git log --oneline
 git show --stat
 git show
 clear
+pwd
