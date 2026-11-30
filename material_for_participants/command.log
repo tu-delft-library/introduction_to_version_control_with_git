@@ -226,3 +226,4 @@ cd ../bio
 pwd
 touch a.pdf b.pdf final.pdf
 nano .gitignore
+git add .gitignore 
