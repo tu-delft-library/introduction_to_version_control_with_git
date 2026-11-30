@@ -257,3 +257,4 @@ git pull origin main
 ls -a
 cd ..
 rm -rf free_fall/
+ls
