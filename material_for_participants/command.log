@@ -46,3 +46,4 @@ git commit -m "Implement free fall formula"
 git add distance.py 
 git status
 git commit -m "Implement free fall formula"
+git log
