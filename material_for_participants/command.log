@@ -200,3 +200,4 @@ git status
 ls
 mkdir plots
 touch earth.png moon.png
+touch plots/mars.jpg plots/jupiter.jpg
