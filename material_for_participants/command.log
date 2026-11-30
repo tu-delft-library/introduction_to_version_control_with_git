@@ -205,3 +205,4 @@ ls
 ls plots
 git status
 nano .gitignore
+git status
