@@ -204,3 +204,4 @@ touch plots/mars.jpg plots/jupiter.jpg
 ls
 ls plots
 git status
+nano .gitignore
