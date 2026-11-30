@@ -105,3 +105,4 @@ git status
 cat distance.py 
 git diff
 git restore distance.py 
+cat distance.py 
