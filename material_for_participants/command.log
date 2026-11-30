@@ -40,3 +40,4 @@ git status
 git log
 nano distance.py
 python distance.py
+cat distance.py 
