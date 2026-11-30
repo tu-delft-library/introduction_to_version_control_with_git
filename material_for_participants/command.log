@@ -198,3 +198,4 @@ cd free_fall/
 pwd
 git status
 ls
+mkdir plots
