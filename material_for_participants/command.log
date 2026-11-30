@@ -196,3 +196,4 @@ pwd
 cd ..
 cd free_fall/
 pwd
+git status
