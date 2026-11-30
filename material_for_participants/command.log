@@ -139,3 +139,4 @@ python distance.py > test.txt
 cat test.txt 
 git add .
 git commit -m "Increase time"
+git show
