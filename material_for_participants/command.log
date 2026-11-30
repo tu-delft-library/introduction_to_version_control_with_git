@@ -34,3 +34,4 @@ cat distance.py
 python distance.py
 git status
 git add distance.py
+git status
