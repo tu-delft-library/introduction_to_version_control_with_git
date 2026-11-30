@@ -177,3 +177,4 @@ git commit -m "My warm drink preference"
 git status
 clear
 git log --oneline
+git reset --hard HEAD~2
