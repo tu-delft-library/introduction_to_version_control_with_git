@@ -135,3 +135,4 @@ git log --online
 git log --oneline
 nano distance.py 
 python distance.py 
+python distance.py > test.txt
