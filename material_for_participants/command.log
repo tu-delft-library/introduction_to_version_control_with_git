@@ -103,3 +103,4 @@ git log --oneline
 git diff e16587f
 git status
 cat distance.py 
+git diff
