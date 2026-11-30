@@ -250,3 +250,4 @@ git status
 git add distance.py 
 git commit -m "Use Moon gravity"
 git log --oneline
+git push origin main
