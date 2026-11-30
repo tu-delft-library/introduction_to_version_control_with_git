@@ -216,3 +216,4 @@ git status
 mkdir more_plots
 touch more_plots/pluto.jpg
 git status
+rm -rf more_plots/
