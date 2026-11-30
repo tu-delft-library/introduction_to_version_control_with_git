@@ -67,3 +67,4 @@ pwd
 mkdir bio
 cd bio
 git init
+nano me.md
