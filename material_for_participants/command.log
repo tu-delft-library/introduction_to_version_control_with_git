@@ -231,3 +231,4 @@ git commit -m "Ignore all pdfs"
 git status --ignore
 git status --ignored
 git status
+nano .gitignore 
