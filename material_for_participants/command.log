@@ -89,3 +89,4 @@ cd free_fall/
 git status
 git log --oneline
 nano distance.py 
+python distance.py 
