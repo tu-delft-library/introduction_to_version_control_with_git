@@ -237,3 +237,4 @@ nano .gitignore
 cat .gitignore
 git status
 clear
+ssh -T git@github.com
