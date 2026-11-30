@@ -56,3 +56,4 @@ python distance.py
 git diff
 git add distance.py 
 git diff
+git diff --staged
