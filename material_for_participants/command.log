@@ -182,3 +182,4 @@ git log --oneline
 git status
 nano me.md
 git add me.md 
+git commit -m "wip"
