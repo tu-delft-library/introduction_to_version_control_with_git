@@ -242,3 +242,4 @@ pwd
 cd ../free_fall/
 git remote add origin git@github.com:catactg/free_fall.git
 git remote -v
+git push origin main
