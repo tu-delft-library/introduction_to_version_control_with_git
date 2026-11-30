@@ -13,3 +13,4 @@ git configt --list --global
 git config --list --global
 python --version
 clear
+pwd
