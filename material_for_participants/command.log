@@ -58,3 +58,4 @@ git add distance.py
 git diff
 git diff --staged
 git status
+git commit -m "Make output human readable"
