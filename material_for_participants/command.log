@@ -10,3 +10,4 @@ git config --global core.editor "nano -w"
 git config --global core.autocrlf input
 git config --global init.defaultbranch main
 git configt --list --global
+git config --list --global
