@@ -262,3 +262,4 @@ git status
 git clone git@github.com:catactg/free_fall.git
 ls
 cd free_fall/
+ls -a
