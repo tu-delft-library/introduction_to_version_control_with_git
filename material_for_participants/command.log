@@ -12,3 +12,4 @@ git config --global init.defaultbranch main
 git configt --list --global
 git config --list --global
 python --version
+clear
