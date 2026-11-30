@@ -116,3 +116,4 @@ git status
 git restore distance.py 
 git status
 clear
+pwd
