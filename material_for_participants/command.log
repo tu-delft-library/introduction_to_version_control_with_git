@@ -159,3 +159,4 @@ git log --oneline
 clear
 nano distance.py 
 git diff
+git add distance.py 
