@@ -248,3 +248,4 @@ nano distance.py
 python distance.py 
 git status
 git add distance.py 
+git commit -m "Use Moon gravity"
