@@ -79,3 +79,5 @@ git diffd
 git diff
 git diff --staged
 git log
+clear
+git diff
