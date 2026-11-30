@@ -144,3 +144,5 @@ git reset --hard HEAD~1
 git log --oneline
 nano distance.py 
 python distance.py > test.txt
+git add .
+git commit -m "Increase time"
