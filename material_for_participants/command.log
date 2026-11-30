@@ -167,3 +167,5 @@ clear
 pwd
 cd ../bio
 pwd
+nano me.md
+cat me.md 
