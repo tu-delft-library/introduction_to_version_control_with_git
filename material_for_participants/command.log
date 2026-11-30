@@ -81,3 +81,4 @@ git diff --staged
 git log
 clear
 git diff
+git diff --staged
