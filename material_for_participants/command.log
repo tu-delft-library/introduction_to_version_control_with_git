@@ -155,3 +155,4 @@ git add distance.py
 git commit -m "Decrease time"
 git show
 git commit --amend -m "Increase time"
+git log --oneline
