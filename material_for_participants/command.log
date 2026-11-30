@@ -146,3 +146,4 @@ nano distance.py
 python distance.py > test.txt
 git add .
 git commit -m "Increase time"
+git log --oneline
