@@ -165,3 +165,5 @@ git log --oneline
 git show
 clear
 pwd
+cd ../bio
+pwd
