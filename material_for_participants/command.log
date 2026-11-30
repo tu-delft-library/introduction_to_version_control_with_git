@@ -140,3 +140,4 @@ cat test.txt
 git add .
 git commit -m "Increase time"
 git show
+git reset --hard HEAD~1
