@@ -71,3 +71,4 @@ nano me.md
 git add me.md
 git commit -m "Name, origina and hobby"
 nano me.md
+git diff
