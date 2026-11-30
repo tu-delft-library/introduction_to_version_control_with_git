@@ -83,3 +83,4 @@ clear
 git diff
 git diff --staged
 clear
+pwd
