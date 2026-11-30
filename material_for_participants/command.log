@@ -188,3 +188,4 @@ git show
 nano recipes.md
 git add recipes.md 
 git commit --amend -m "Add favorite food"
+git log --oneline
