@@ -239,3 +239,4 @@ git status
 clear
 ssh -T git@github.com
 pwd
+cd ../free_fall/
