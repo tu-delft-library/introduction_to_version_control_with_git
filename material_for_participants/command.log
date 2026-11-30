@@ -210,3 +210,4 @@ git add .gitignore
 git commit -m "Ignore png files and plots folder"
 git status
 git add earth.png
+git status --ignored
