@@ -128,3 +128,5 @@ git restore me.md
 cat me.md
 clear
 pwd
+cd ..
+cd free_fall/
