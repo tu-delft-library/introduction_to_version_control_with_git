@@ -107,3 +107,4 @@ git diff
 git restore distance.py 
 cat distance.py 
 python distance.py 
+git log --oneline
