@@ -220,3 +220,4 @@ rm -rf more_plots/
 git status
 git log --oneline
 git show
+clear
