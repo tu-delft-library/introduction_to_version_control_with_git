@@ -41,3 +41,4 @@ git log
 nano distance.py
 python distance.py
 cat distance.py 
+git diff
