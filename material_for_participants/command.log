@@ -5,3 +5,4 @@ cd Desktop/
 pwd
 git version
 git config --global user.name "Catalina Tobon Gomez"
+git config --global user.email "catactg@gmail.com"
