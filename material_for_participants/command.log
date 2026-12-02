@@ -272,3 +272,4 @@ git restore -s HEAD distance.py
 git restore distance.py 
 pwd
 clear
+git clone git@github.com:ajgeers/ajgeers.github.io.git
